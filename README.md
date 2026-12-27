@@ -5,7 +5,8 @@ Generic USB-C PD sink controller firmware for `CH32X035F8U6` with Dell 1-Wire an
 > Note: This README is an AI-generated placeholder/template. It will be updated later — **works soon™**.
 
 ## Credits
-- USB-PD sink logic based on / adapted from open-source `usbpd_sink` implementations for WCH `CH32X035` / similar RISC-V MCUs (exact upstream repo/author to be filled in once verified).
+- USB-PD PHY trigger structure adapted from [`krzysztofgawrys/ch32x035-usb-power-meter`](https://github.com/krzysztofgawrys/ch32x035-usb-power-meter).
+
 
 ## Layout
 - `src/main.c` — main loop, LED status, power gate, PD polling
