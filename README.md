@@ -1,4 +1,4 @@
-# USB_PD_LAPTOP_CHARGER_FIRWAMRE
+# USB_PD_LAPTOP_CHARGER_FIRMWARE
 
 Generic USB-C PD sink controller firmware for `CH32X035F8U6` with Dell 1-Wire and HP Smart-Pin profile output.
 
